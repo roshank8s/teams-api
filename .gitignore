@@ -1,0 +1,6 @@
+__pycache__/
+backup/
+jadx/
+teams_internal_api.py--ignore
+*.pyc
+.teams_tokens.json
